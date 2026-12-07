@@ -131,7 +131,7 @@ cv:
           - A. Manzoni
           - S. Mishra
         releaseDate: 2026
-        summary: To appear in the arXiv.
+        summary: To appear on arXiv.
 
       - title: "METRO: Metric-Enhanced Token Routing Operator"
         authors:
@@ -157,6 +157,7 @@ cv:
           - L. Lingsch
           - F. O. L. Chamon
         releaseDate: 2026
+        summary: To appear on arXiv.
 
       - title: Neuro-Symbolic ODE Discovery with Latent Grammar Flow
         authors:
