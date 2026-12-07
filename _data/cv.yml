@@ -164,7 +164,8 @@ cv:
           - E. Chatzi
           - G. Kissas
         releaseDate: 2026
-        publisher: arXiv preprint arXiv:2604.16232
+        publisher: Mechanical Systems and Signal Processing
+        summary: Accepted; to appear.
 
       - title: "Phaedra: Learning High-Fidelity Discrete Tokenization for the Physical Science"
         authors:
