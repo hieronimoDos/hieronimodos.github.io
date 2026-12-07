@@ -157,7 +157,6 @@ cv:
           - L. Lingsch
           - F. O. L. Chamon
         releaseDate: 2026
-        summary: Under Review NeurIPS 2026.
 
       - title: Neuro-Symbolic ODE Discovery with Latent Grammar Flow
         authors:
